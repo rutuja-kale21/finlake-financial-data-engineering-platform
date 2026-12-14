@@ -1,0 +1,7 @@
+2026-12-12 13:24:05,779 - INFO - Starting extraction for IBM
+2026-12-12 13:24:18,378 - INFO - Successfully extracted IBM
+2026-12-12 13:24:18,386 - INFO - Bronze data saved: C:\Users\rutuja.kale\OneDrive - Havas\Desktop\de_project\FinLake-Financial-Data-Platform\data\bronze\alpha_vantage\symbol=IBM\ingestion_date=2026-12-12\stock_data.json
+2026-12-12 13:24:18,406 - INFO - Silver data saved: C:\Users\rutuja.kale\OneDrive - Havas\Desktop\de_project\FinLake-Financial-Data-Platform\data\silver\stock_prices\IBM_stock_prices.csv
+2026-12-13 05:24:16,298 - INFO - Starting extraction for IBM
+2026-12-13 05:24:18,241 - INFO - Successfully extracted IBM
+2026-12-13 05:24:18,245 - INFO - Starting SEC EDGAR extraction

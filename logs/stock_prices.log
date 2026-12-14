@@ -1,0 +1,19 @@
+2026-12-14 06:10:43,507 - INFO - ============================================================
+2026-12-14 06:10:43,507 - INFO - FinLake Stock Prices Silver Pipeline Started
+2026-12-14 06:10:43,507 - INFO - ============================================================
+2026-12-14 06:10:43,508 - INFO - Latest Bronze file: C:\Users\rutuja.kale\OneDrive - Havas\Desktop\de_project\FinLake-Financial-Data-Platform\data\bronze\alpha_vantage\stock_prices\ingestion_date=2026-12-12\raw_235418243869.json
+2026-12-14 06:10:43,508 - INFO - Reading Bronze JSON data
+2026-12-14 06:10:43,511 - INFO - Total raw stock records extracted: 100
+2026-12-14 06:10:56,770 - INFO - Spark session created successfully
+2026-12-14 06:10:58,847 - INFO - Spark DataFrame created successfully
+2026-12-14 06:10:58,850 - INFO - Bronze DataFrame schema:
+2026-12-14 06:11:13,646 - INFO - Records before transformation: 100
+2026-12-14 06:11:27,506 - INFO - Invalid records identified: 0
+2026-12-14 06:11:37,232 - INFO - Valid Silver records: 100
+2026-12-14 06:11:37,234 - INFO - Silver DataFrame schema:
+2026-12-14 06:11:59,841 - INFO - Silver data saved successfully: C:\Users\rutuja.kale\OneDrive - Havas\Desktop\de_project\FinLake-Financial-Data-Platform\data\silver\stock_prices\stock_prices.csv
+2026-12-14 06:11:59,841 - INFO - ============================================================
+2026-12-14 06:11:59,842 - INFO - Silver Pipeline Completed Successfully
+2026-12-14 06:11:59,842 - INFO - ============================================================
+2026-12-14 06:12:00,809 - INFO - Spark session stopped
+2026-12-14 06:12:00,814 - INFO - Closing down clientserver connection
