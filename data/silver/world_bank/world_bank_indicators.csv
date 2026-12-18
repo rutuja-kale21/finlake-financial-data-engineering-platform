@@ -1,0 +1,135 @@
+
+country_id,country_name,country_iso3_code,indicator_code,indicator_name,year,value,unit,observation_status,decimal_places
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2025,,,MISSING,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2024,2.949525,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2023,4.116338,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2022,8.002800,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2021,4.697859,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2020,1.233584,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2019,1.812210,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2018,2.442583,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2017,2.130110,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2016,1.261583,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2015,0.118627,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2014,1.622223,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2013,1.464833,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2012,2.069337,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2011,3.156842,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2010,1.640043,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2009,-0.355546,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2008,3.839100,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2007,2.852672,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2006,3.225944,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2005,3.392747,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2004,2.677237,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2003,2.270095,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2002,1.586032,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2001,2.826171,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",2000,3.376857,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1999,2.188027,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1998,1.552279,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1997,2.337690,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1996,2.931204,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1995,2.805420,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1994,2.607442,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1993,2.951657,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1992,3.028820,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1991,4.234964,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1990,5.397956,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1989,4.827003,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1988,4.077741,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1987,3.664563,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1986,1.898048,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1985,3.545644,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1984,4.300535,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1983,3.212435,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1982,6.131427,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1981,10.334715,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1980,13.549202,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1979,11.254471,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1978,7.630964,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1977,6.501684,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1976,5.744813,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1975,9.143147,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1974,11.054805,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1973,6.177760,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1972,3.272278,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1971,4.292767,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1970,5.838255,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1969,5.462386,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1968,4.271796,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1967,2.772786,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1966,3.015075,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1965,1.585169,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1964,1.278912,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1963,1.239669,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1962,1.198773,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1961,1.070724,,AVAILABLE,1
+US,United States,USA,FP.CPI.TOTL.ZG,"Inflation, consumer prices (annual %)",1960,1.457976,,AVAILABLE,1
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2025,30769700000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2024,29298013000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2023,27811517000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2022,26054614000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2021,23725645000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2020,21375281000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2019,21539982000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2018,20656516000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2017,19612102000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2016,18804913000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2015,18295019000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2014,17608138000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2013,16880683000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2012,16253970000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2011,15599732000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2010,15048971000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2009,14478067000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2008,14769862000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2007,14474228000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2006,13815583000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2005,13039197000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2004,12217196000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2003,11456450000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2002,10929108000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2001,10581929000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),2000,10250952000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1999,9631172000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1998,9062817000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1997,8577552000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1996,8073122000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1995,7639749000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1994,7287236000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1993,6858559000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1992,6520327000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1991,6158129000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1990,5963144000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1989,5641580000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1988,5236438000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1987,4855215000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1986,4579631000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1985,4338979000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1984,4037613000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1983,3634038000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1982,3343789000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1981,3207041000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1980,2857307000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1979,2627333000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1978,2351599000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1977,2081826000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1976,1873412000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1975,1684904000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1974,1545243000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1973,1425376000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1972,1279110000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1971,1164850000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1970,1073303000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1969,1017438172413.790000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1968,940225000000.000000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1967,859620034482.759000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1966,813032758620.690000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1965,741904862068.965000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1964,684144620689.655000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1963,637058551724.138000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1962,603639413793.103000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1961,561940310344.828000,,AVAILABLE,0
+US,United States,USA,NY.GDP.MKTP.CD,GDP (current US$),1960,541988586206.897000,,AVAILABLE,0
+US,United States,USA,SL.UEM.TOTL.ZS,"Unemployment, total (% of total labor force) (modeled ILO estimate)",2025,4.198000,,AVAILABLE,1
